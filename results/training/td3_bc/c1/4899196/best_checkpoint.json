@@ -1,0 +1,8 @@
+{
+  "episodes": 25,
+  "metric": "endpoint_curriculum_goal_success",
+  "model_prefix": "${PROJECT_ROOT}/sbatch/slurm_train_logs/td3_bc_curriculum1/4899196/model/best",
+  "normalization_path": "${PROJECT_ROOT}/sbatch/slurm_train_logs/td3_bc_curriculum1/4899196/model/state_normalization.npz",
+  "score": 0.0,
+  "step": 0
+}

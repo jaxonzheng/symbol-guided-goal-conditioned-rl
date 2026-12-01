@@ -1,0 +1,9 @@
+controller,category,successes,episodes,rate,wilson_95_low,wilson_95_high,attempt_successes,attempts,attempt_rate
+scrl,object0_first,81,100,0.81,0.7222115462093562,0.8748524849023126,81,157,0.5159235668789809
+scrl,object0_after_other,0,0,,,,0,0,
+scrl,object1_first,0,0,,,,0,0,
+scrl,object1_after_other,0,78,0.0,0.0,0.04693780971219429,0,295,0.0
+td3_bc,object0_first,2,100,0.02,0.00550196755016235,0.07001179072854388,2,379,0.005277044854881266
+td3_bc,object0_after_other,0,0,,,,0,0,
+td3_bc,object1_first,0,0,,,,0,0,
+td3_bc,object1_after_other,0,0,,,,0,0,

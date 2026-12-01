@@ -1,0 +1,20 @@
+RAD exclusion notice
+====================
+
+Source reviewed: https://github.com/MishaLaskin/rad
+
+At the time of the licensing audit (2026-11-30), the public RAD repository did
+not contain a LICENSE file, and the referenced source files did not contain a
+copyright or license notice. No license is inferred from public availability.
+
+Upstream SCRL bundled several RAD-derived augmentation implementations and a
+RAD-derived color-jitter transform. Those paths were not selected by any
+audited thesis configuration and have been excluded from this public release
+rather than relicensed. `rlkit/networks/transform_layer.py` is not distributed.
+
+The release retains only SCRL's `random_crop`, which differs from RAD's crop
+implementation and first appears in SCRL commit
+`8e1cd26c51d990b26a6c7f762b6d148128dbf319` by Chongyi Zheng. The retained
+function is unchanged from the original thesis workspace. The public release
+therefore supports only `augment_order=['crop']`; historical thesis
+configurations used that option with augmentation probability 0.5.

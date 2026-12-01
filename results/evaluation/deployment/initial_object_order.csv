@@ -1,0 +1,7 @@
+controller,order_source,object0,object1
+scrl,raw_lama,0,100
+scrl,executed_initial_plan,100,0
+scrl,actual_first_pick,100,0
+td3_bc,raw_lama,0,100
+td3_bc,executed_initial_plan,100,0
+td3_bc,actual_first_pick,100,0

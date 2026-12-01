@@ -1,0 +1,7 @@
+experiment,run_id,metric,peak,peak_epoch,final,episodes_per_checkpoint,horizon
+pick_stage1_depth_2881939,2881939,eval/state_desired_goal/final/align_success Mean,0.58,-55,0.54,50,400
+pick_stage2_4681072,4681072,eval/state_desired_goal/final/pick_grasp_success Mean,0.08,170,0.04,50,400
+pick_stage3_3551195,3551195,eval/state_desired_goal/final/pick_grasp_success Mean,0.24,85,0.08,50,400
+place_stage1_2886359,2886359,eval/state_desired_goal/final/move_align_success Mean,1.0,-285,0.92,50,400
+place_stage2_3044867,3044867,eval/state_desired_goal/final/place_release_success Mean,1.0,15,0.96,50,400
+place_stage3_4730583,4730583,eval/state_desired_goal/final/place_sequence_success Mean,0.92,130,0.7,50,400

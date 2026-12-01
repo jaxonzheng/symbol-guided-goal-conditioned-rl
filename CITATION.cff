@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: "Symbol-Guided Goal-Conditioned Reinforcement Learning for Domestic Service Robots"
+message: "Please cite this Master's thesis implementation and the upstream Stabilizing Contrastive Reinforcement Learning and TD3+BC works described in docs/ATTRIBUTION.md."
+type: software
+authors:
+  - family-names: Cheng
+    given-names: Jaxon
+    affiliation: RWTH Aachen University
+version: 0.1.0
+repository-code: "https://github.com/jaxonzheng/symbol-guided-goal-conditioned-rl"
+url: "https://github.com/jaxonzheng/symbol-guided-goal-conditioned-rl"
+license: MIT

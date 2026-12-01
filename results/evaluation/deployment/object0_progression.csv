@@ -1,0 +1,4 @@
+controller,grasp_successes,grasp_episodes,grasp_rate,placement_successes,placement_episodes,placement_rate,placement_given_grasp_successes,placement_given_grasp_episodes,placement_given_grasp_rate
+scrl,81,100,0.81,78,100,0.78,78,81,0.9629629629629629
+td3_bc,2,100,0.02,0,100,0.0,0,2,0.0
+flat_scrl,60,100,0.6,1,100,0.01,1,60,0.016666666666666666

@@ -1,0 +1,233 @@
+{
+  "add_env_demos": false,
+  "add_env_offpolicy_data": false,
+  "algo_kwargs": {
+    "batch_size": 2048,
+    "best_checkpoint_metric": "eval/state_desired_goal/final/curriculum_goal_success Mean",
+    "best_checkpoint_mode": "max",
+    "eval_epoch_freq": 5,
+    "eval_only": false,
+    "min_num_steps_before_training": 4000,
+    "num_epochs": 300,
+    "num_eval_paths_per_epoch": null,
+    "num_eval_steps_per_epoch": 22000,
+    "num_evals_per_train_loop": 10,
+    "num_expl_steps_per_train_loop": 0,
+    "num_online_trains_per_train_loop": 2000,
+    "num_trains_per_train_loop": 1000,
+    "offline_expl_epoch_freq": 5,
+    "start_epoch": 0
+  },
+  "deterministic_eval_policy": false,
+  "env_class": {
+    "$class": "__main__.StretchEnvClass"
+  },
+  "env_kwargs": {
+    "curriculum_problem_file": "${PROJECT_ROOT}/pddl_file/curriculum_training_problem-4.pddl",
+    "depth_max": 3.0,
+    "depth_min": 0.5,
+    "force_pick_grasp_gripper": false,
+    "force_place_move_align_gripper": true,
+    "image_height": 48,
+    "image_mode": "rgb",
+    "image_width": 48,
+    "num_objects": 2,
+    "pick_grasp_attach_mode": "contact",
+    "pick_grasp_attach_xy_tolerance": 0.06,
+    "pick_grasp_attach_z_tolerance": 0.12,
+    "pick_grasp_reset_to_pregrasp": false,
+    "scene_xml": "simple_scene_two_objects_container.xml",
+    "target_obj_id": 1,
+    "task_stage": "sequence_pick_place",
+    "test_env": true
+  },
+  "eval_save_video_kwargs": {
+    "pad_color": 0,
+    "save_video_period": 25
+  },
+  "eval_seeds": 14,
+  "evaluation_goal_sampling_mode": "presampled_images",
+  "exp_id": 0,
+  "exp_name": "experiments/train_eval_stable_contrastive_rl",
+  "expl_save_video_kwargs": {
+    "pad_color": 0,
+    "save_video_period": 25
+  },
+  "exploration_goal_sampling_mode": "presampled_images",
+  "ground_truth_expl_goals": true,
+  "imsize": 48,
+  "launcher_config": {
+    "base_log_dir": "${PROJECT_ROOT}/sbatch/slurm_train_logs/sequence_pick_place_curriculum4_lama_steps110_from4631871_epoch200_peak/4741516",
+    "exp_name": "experiments/train_eval_stable_contrastive_rl",
+    "gpu_id": 0,
+    "instance_type": "g3.4xlarge",
+    "mode": "here_no_doodad",
+    "prepend_date_to_exp_name": false,
+    "region": "us-west-1",
+    "s3_log_prefix": "",
+    "slurm_config": {
+      "slurm_config_envfile": "${RLKIT_SLURM_ENVFILE}",
+      "slurm_config_name": "gpu"
+    },
+    "ssh_host": null,
+    "time_in_mins": null,
+    "unpack_variant": true,
+    "use_gpu": true
+  },
+  "load_demos": true,
+  "logger_config": {
+    "run_id": 0,
+    "snapshot_gap": 50,
+    "snapshot_mode": "gap",
+    "wandb": true,
+    "wandb_kwargs": {
+      "group": "sequence_pick_place_curriculum4_lama_steps110_from4631871_epoch200_peak",
+      "name": "4741516_lambda0.5",
+      "project": "Stable_Contrastive_RL"
+    }
+  },
+  "max_path_length": 880,
+  "method_name": "stable_contrastive_rl",
+  "network_type": "contrastive_cnn",
+  "num_demos": 9999,
+  "num_video_columns": 5,
+  "online_offline_split": true,
+  "online_offline_split_replay_buffer_kwargs": {
+    "offline_replay_buffer_kwargs": {
+      "fraction_distribution_context": 0.0,
+      "fraction_future_context": 1.0,
+      "fraction_next_context": 0.0,
+      "max_size": 600000,
+      "neg_from_the_same_traj": false
+    },
+    "online_replay_buffer_kwargs": {
+      "fraction_distribution_context": 0.0,
+      "fraction_future_context": 1.0,
+      "fraction_next_context": 0.0,
+      "max_size": 400000,
+      "neg_from_the_same_traj": false
+    },
+    "sample_online_fraction": 0.0
+  },
+  "path_loader_kwargs": {
+    "add_demos_to_replay_buffer": true,
+    "delete_after_loading": false,
+    "demo_paths": [
+      {
+        "is_demo": true,
+        "obs_dict": true,
+        "path": "${PROJECT_ROOT}/data/sequence_pick_place/sequence_pick_place_curriculum4_lama_steps110_from4631871_epoch200_peak_4000trajs_gripper_minus1.pkl",
+        "use_latents": false
+      }
+    ],
+    "demo_train_split": 0.95,
+    "demos_saving_path": null,
+    "recompute_reward": true,
+    "split_max_steps": null
+  },
+  "pointcloud_kwargs": {
+    "camera_name": "left_front_view",
+    "depth_max": 2.0,
+    "depth_min": 0.2,
+    "num_points": 2048,
+    "num_slots": null,
+    "object_centric": false,
+    "object_pointcloud_sampling": "farthest",
+    "point_dim": 6,
+    "pointcloud_key": "pointcloud_observation",
+    "pointcloud_source": "radar",
+    "points_per_slot": 128,
+    "radar_color_source": "geom",
+    "radar_cols": 128,
+    "radar_fovy": 45.0,
+    "radar_rows": 128,
+    "radar_site": "left_front_radar"
+  },
+  "policy_class": {
+    "$class": "rlkit.networks.gaussian_policy.GaussianCNNPolicy"
+  },
+  "policy_kwargs": {
+    "hidden_sizes": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "layer_norm": true,
+    "max_log_std": -1,
+    "min_log_std": -13,
+    "output_activation": null,
+    "std": 0.15,
+    "std_architecture": "shared"
+  },
+  "presampled_goal_kwargs": {
+    "eval_goals": "${PROJECT_ROOT}/data/sequence_pick_place_eval_goals/sequence_pick_place_curriculum4_lama_steps110_from4631871_epoch200_peak_500eval_goals.pkl",
+    "eval_goals_kwargs": {},
+    "expl_goals": "${PROJECT_ROOT}/data/sequence_pick_place_eval_goals/sequence_pick_place_curriculum4_lama_steps110_from4631871_epoch200_peak_500eval_goals.pkl",
+    "expl_goals_kwargs": {},
+    "training_goals": "${PROJECT_ROOT}/data/sequence_pick_place_eval_goals/sequence_pick_place_curriculum4_lama_steps110_from4631871_epoch200_peak_500eval_goals.pkl",
+    "training_goals_kwargs": {}
+  },
+  "pretrained_rl_path": "${PROJECT_ROOT}/results/curriculum4_from_4631871_peak/checkpoints/4631871_epoch200_best.pt",
+  "qf_kwargs": {
+    "hidden_sizes": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "img_encoder_arch": "cnn",
+    "init_w": 1e-12,
+    "layer_norm": true,
+    "repr_log_scale": null,
+    "repr_norm": true,
+    "repr_norm_temp": true,
+    "representation_dim": 16,
+    "twin_q": true
+  },
+  "renderer_kwargs": {
+    "create_image_format": "HWC",
+    "flatten_image": true,
+    "height": 48,
+    "output_image_format": "CWH",
+    "width": 48
+  },
+  "replay_buffer_kwargs": {
+    "fraction_distribution_context": 0.0,
+    "fraction_future_context": 1.0,
+    "fraction_next_context": 0.0,
+    "max_size": 1000000,
+    "neg_from_the_same_traj": false
+  },
+  "reward_kwargs": {
+    "epsilon": 6.0,
+    "obs_type": "image",
+    "reward_type": "sparse",
+    "terminate_episode": false
+  },
+  "run_id": 0,
+  "save_alignment_endpoints": false,
+  "save_curriculum_path_diagnostics": false,
+  "save_paths": false,
+  "save_video": true,
+  "terminate_eval_on_curriculum_success": true,
+  "trainer_kwargs": {
+    "augment_order": [
+      "crop"
+    ],
+    "augment_probability": 0.5,
+    "bc_coef": 0.5,
+    "discount": 0.99,
+    "entropy_coefficient": 0.0,
+    "gradient_clipping": null,
+    "lr": 0.0003,
+    "soft_target_tau": 0.005,
+    "target_entropy": 0.0,
+    "use_td": true
+  },
+  "training_goal_sampling_mode": "presampled_images",
+  "trial_name": "id0",
+  "unique_id": "beaf4bfa-1ba1-461f-bda8-c6825e3f61da",
+  "use_image": true,
+  "use_pointcloud": false
+}

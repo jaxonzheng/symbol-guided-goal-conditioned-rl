@@ -1,0 +1,196 @@
+{
+  "add_env_demos": false,
+  "add_env_offpolicy_data": false,
+  "algo_kwargs": {
+    "batch_size": 2048,
+    "eval_epoch_freq": 5,
+    "eval_only": false,
+    "min_num_steps_before_training": 4000,
+    "num_epochs": 0,
+    "num_eval_steps_per_epoch": 20000,
+    "num_expl_steps_per_train_loop": 0,
+    "num_online_trains_per_train_loop": 2000,
+    "num_trains_per_train_loop": 1000,
+    "offline_expl_epoch_freq": 5,
+    "start_epoch": -300
+  },
+  "env_class": {
+    "$class": "__main__.StretchEnvClass"
+  },
+  "env_kwargs": {
+    "depth_max": 3.0,
+    "depth_min": 0.5,
+    "image_height": 48,
+    "image_mode": "rgb",
+    "image_width": 48,
+    "task_stage": "place_move_align",
+    "test_env": true
+  },
+  "eval_save_video_kwargs": {
+    "pad_color": 0,
+    "save_video_period": 25
+  },
+  "eval_seeds": 14,
+  "evaluation_goal_sampling_mode": "presampled_images",
+  "exp_id": 0,
+  "exp_name": "experiments/train_eval_stable_contrastive_rl",
+  "expl_save_video_kwargs": {
+    "pad_color": 0,
+    "save_video_period": 25
+  },
+  "exploration_goal_sampling_mode": "presampled_images",
+  "ground_truth_expl_goals": true,
+  "imsize": 48,
+  "launcher_config": {
+    "base_log_dir": "${PROJECT_ROOT}/sbatch/slurm_train_logs/place_stage1_test/2886359",
+    "exp_name": "experiments/train_eval_stable_contrastive_rl",
+    "gpu_id": 0,
+    "instance_type": "g3.4xlarge",
+    "mode": "here_no_doodad",
+    "prepend_date_to_exp_name": false,
+    "region": "us-west-1",
+    "s3_log_prefix": "",
+    "slurm_config": {
+      "slurm_config_envfile": "${RLKIT_SLURM_ENVFILE}",
+      "slurm_config_name": "gpu"
+    },
+    "ssh_host": null,
+    "time_in_mins": null,
+    "unpack_variant": true,
+    "use_gpu": true
+  },
+  "load_demos": true,
+  "logger_config": {
+    "run_id": 0,
+    "snapshot_gap": 50,
+    "snapshot_mode": "gap",
+    "wandb": true,
+    "wandb_kwargs": {
+      "group": "place1_move_align",
+      "name": "2886359",
+      "project": "Stable_Contrastive_RL"
+    }
+  },
+  "max_path_length": 400,
+  "method_name": "stable_contrastive_rl",
+  "network_type": "contrastive_cnn",
+  "num_demos": 9999,
+  "num_video_columns": 5,
+  "online_offline_split": true,
+  "online_offline_split_replay_buffer_kwargs": {
+    "offline_replay_buffer_kwargs": {
+      "fraction_distribution_context": 0.0,
+      "fraction_future_context": 1.0,
+      "fraction_next_context": 0.0,
+      "max_size": 600000,
+      "neg_from_the_same_traj": false
+    },
+    "online_replay_buffer_kwargs": {
+      "fraction_distribution_context": 0.0,
+      "fraction_future_context": 1.0,
+      "fraction_next_context": 0.0,
+      "max_size": 400000,
+      "neg_from_the_same_traj": false
+    },
+    "sample_online_fraction": 0.0
+  },
+  "path_loader_kwargs": {
+    "add_demos_to_replay_buffer": true,
+    "delete_after_loading": false,
+    "demo_paths": [
+      {
+        "is_demo": true,
+        "obs_dict": true,
+        "path": "${PROJECT_ROOT}/data/pddl_place_stage1_12000.pkl",
+        "use_latents": false
+      }
+    ],
+    "demo_train_split": 0.95,
+    "demos_saving_path": null,
+    "recompute_reward": true,
+    "split_max_steps": null
+  },
+  "policy_class": {
+    "$class": "rlkit.networks.gaussian_policy.GaussianCNNPolicy"
+  },
+  "policy_kwargs": {
+    "hidden_sizes": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "layer_norm": true,
+    "max_log_std": -1,
+    "min_log_std": -13,
+    "output_activation": null,
+    "std": 0.05,
+    "std_architecture": "shared"
+  },
+  "presampled_goal_kwargs": {
+    "eval_goals": "${PROJECT_ROOT}/data/place_eval_goals/place1_eval_goals.pkl",
+    "eval_goals_kwargs": {},
+    "expl_goals": "${PROJECT_ROOT}/data/place_eval_goals/place1_eval_goals.pkl",
+    "expl_goals_kwargs": {},
+    "training_goals": "${PROJECT_ROOT}/data/place_eval_goals/place1_eval_goals.pkl",
+    "training_goals_kwargs": {}
+  },
+  "pretrained_rl_path": null,
+  "qf_kwargs": {
+    "hidden_sizes": [
+      1024,
+      1024,
+      1024,
+      1024
+    ],
+    "img_encoder_arch": "cnn",
+    "init_w": 1e-12,
+    "layer_norm": true,
+    "repr_log_scale": null,
+    "repr_norm": true,
+    "repr_norm_temp": true,
+    "representation_dim": 16,
+    "twin_q": true
+  },
+  "renderer_kwargs": {
+    "create_image_format": "HWC",
+    "flatten_image": true,
+    "height": 48,
+    "output_image_format": "CWH",
+    "width": 48
+  },
+  "replay_buffer_kwargs": {
+    "fraction_distribution_context": 0.0,
+    "fraction_future_context": 1.0,
+    "fraction_next_context": 0.0,
+    "max_size": 1000000,
+    "neg_from_the_same_traj": false
+  },
+  "reward_kwargs": {
+    "epsilon": 6.0,
+    "obs_type": "image",
+    "reward_type": "sparse",
+    "terminate_episode": false
+  },
+  "run_id": 0,
+  "save_paths": false,
+  "save_video": true,
+  "trainer_kwargs": {
+    "augment_order": [
+      "crop"
+    ],
+    "augment_probability": 0.5,
+    "bc_coef": 1.0,
+    "discount": 0.99,
+    "entropy_coefficient": 0.0,
+    "gradient_clipping": null,
+    "lr": 0.0003,
+    "soft_target_tau": 0.005,
+    "target_entropy": 0.0,
+    "use_td": true
+  },
+  "training_goal_sampling_mode": "presampled_images",
+  "trial_name": "id0",
+  "unique_id": "7b76b37f-539c-4ba1-b7a5-f89ad675ada7",
+  "use_image": true
+}

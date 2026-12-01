@@ -1,0 +1,189 @@
+{
+  "dataset": "${PROJECT_ROOT}/json_trajectories/sequence_pick_place_physical_contact_release_v1_curriculum2_complete4000_supp4877117",
+  "dataset_transitions": 876000,
+  "experiments": {
+    "B0": {
+      "counts": {
+        "event_requested": 49697,
+        "event_used": 39708,
+        "final_placement_goals": 43380,
+        "goal_event_attachment_onset": 178,
+        "goal_event_displacement": 60857,
+        "goal_event_lift_onset": 0,
+        "goal_event_placement_onset": 1415,
+        "goal_event_release_onset": 1415,
+        "object_hybrid_reward_disagreement": 0,
+        "reward_zero": 26953,
+        "samples": 100000,
+        "selected_fallback": 9989,
+        "selected_legacy_union": 39708,
+        "selected_uniform": 50303,
+        "terminal": 26953
+      },
+      "rates": {
+        "event_requested": 0.49697,
+        "event_used": 0.39708,
+        "final_placement_goals": 0.4338,
+        "goal_event_attachment_onset": 0.00178,
+        "goal_event_displacement": 0.60857,
+        "goal_event_lift_onset": 0.0,
+        "goal_event_placement_onset": 0.01415,
+        "goal_event_release_onset": 0.01415,
+        "object_hybrid_reward_disagreement": 0.0,
+        "reward_zero": 0.26953,
+        "selected_fallback": 0.09989,
+        "selected_legacy_union": 0.39708,
+        "selected_uniform": 0.50303,
+        "terminal": 0.26953
+      }
+    },
+    "B1": {
+      "counts": {
+        "event_requested": 49826,
+        "event_used": 39680,
+        "final_placement_goals": 61336,
+        "goal_event_attachment_onset": 2492,
+        "goal_event_displacement": 59690,
+        "goal_event_lift_onset": 3429,
+        "goal_event_placement_onset": 23303,
+        "goal_event_release_onset": 23303,
+        "object_hybrid_reward_disagreement": 0,
+        "reward_zero": 26001,
+        "samples": 100000,
+        "selected_attachment": 2425,
+        "selected_displacement": 11368,
+        "selected_fallback": 10146,
+        "selected_lift": 3320,
+        "selected_placement": 11352,
+        "selected_release": 11215,
+        "selected_uniform": 50174,
+        "terminal": 26001
+      },
+      "rates": {
+        "event_requested": 0.49826,
+        "event_used": 0.3968,
+        "final_placement_goals": 0.61336,
+        "goal_event_attachment_onset": 0.02492,
+        "goal_event_displacement": 0.5969,
+        "goal_event_lift_onset": 0.03429,
+        "goal_event_placement_onset": 0.23303,
+        "goal_event_release_onset": 0.23303,
+        "object_hybrid_reward_disagreement": 0.0,
+        "reward_zero": 0.26001,
+        "selected_attachment": 0.02425,
+        "selected_displacement": 0.11368,
+        "selected_fallback": 0.10146,
+        "selected_lift": 0.0332,
+        "selected_placement": 0.11352,
+        "selected_release": 0.11215,
+        "selected_uniform": 0.50174,
+        "terminal": 0.26001
+      }
+    },
+    "B2": {
+      "counts": {
+        "event_requested": 49697,
+        "event_used": 39708,
+        "final_placement_goals": 43380,
+        "goal_event_attachment_onset": 178,
+        "goal_event_displacement": 60857,
+        "goal_event_lift_onset": 0,
+        "goal_event_placement_onset": 1415,
+        "goal_event_release_onset": 1415,
+        "object_hybrid_reward_disagreement": 0,
+        "reward_zero": 26953,
+        "samples": 100000,
+        "selected_fallback": 9989,
+        "selected_legacy_union": 39708,
+        "selected_uniform": 50303,
+        "terminal": 26953
+      },
+      "rates": {
+        "event_requested": 0.49697,
+        "event_used": 0.39708,
+        "final_placement_goals": 0.4338,
+        "goal_event_attachment_onset": 0.00178,
+        "goal_event_displacement": 0.60857,
+        "goal_event_lift_onset": 0.0,
+        "goal_event_placement_onset": 0.01415,
+        "goal_event_release_onset": 0.01415,
+        "object_hybrid_reward_disagreement": 0.0,
+        "reward_zero": 0.26953,
+        "selected_fallback": 0.09989,
+        "selected_legacy_union": 0.39708,
+        "selected_uniform": 0.50303,
+        "terminal": 0.26953
+      }
+    },
+    "B3": {
+      "counts": {
+        "event_requested": 49826,
+        "event_used": 39680,
+        "final_placement_goals": 61336,
+        "goal_event_attachment_onset": 2492,
+        "goal_event_displacement": 59690,
+        "goal_event_lift_onset": 3429,
+        "goal_event_placement_onset": 23303,
+        "goal_event_release_onset": 23303,
+        "object_hybrid_reward_disagreement": 0,
+        "reward_zero": 26001,
+        "samples": 100000,
+        "selected_attachment": 2425,
+        "selected_displacement": 11368,
+        "selected_fallback": 10146,
+        "selected_lift": 3320,
+        "selected_placement": 11352,
+        "selected_release": 11215,
+        "selected_uniform": 50174,
+        "terminal": 26001
+      },
+      "rates": {
+        "event_requested": 0.49826,
+        "event_used": 0.3968,
+        "final_placement_goals": 0.61336,
+        "goal_event_attachment_onset": 0.02492,
+        "goal_event_displacement": 0.5969,
+        "goal_event_lift_onset": 0.03429,
+        "goal_event_placement_onset": 0.23303,
+        "goal_event_release_onset": 0.23303,
+        "object_hybrid_reward_disagreement": 0.0,
+        "reward_zero": 0.26001,
+        "selected_attachment": 0.02425,
+        "selected_displacement": 0.11368,
+        "selected_fallback": 0.10146,
+        "selected_lift": 0.0332,
+        "selected_placement": 0.11352,
+        "selected_release": 0.11215,
+        "selected_uniform": 0.50174,
+        "terminal": 0.26001
+      }
+    }
+  },
+  "samples_per_experiment": 100000,
+  "seed": 0,
+  "semantic_audit": {
+    "component_confusion": {
+      "handempty_proxy": {
+        "recorded_0_inferred_0": 491070,
+        "recorded_1_inferred_1": 388930
+      },
+      "object0_in_container0": {
+        "recorded_0_inferred_0": 619601,
+        "recorded_1_inferred_1": 260399
+      },
+      "object1_on_table": {
+        "recorded_1_inferred_1": 880000
+      }
+    },
+    "final_goal_confusion": {
+      "recorded_0_inferred_0": 700000,
+      "recorded_1_inferred_1": 180000
+    },
+    "placement_onsets": 4000,
+    "recorded_final_label_change_state_l2_median": 1.0007240772247314,
+    "recorded_final_label_change_state_l2_min": 1.0006781816482544,
+    "rounded_1e-5_identical_label_conflicts": 0,
+    "states": 880000,
+    "trajectories": 4000
+  }
+}

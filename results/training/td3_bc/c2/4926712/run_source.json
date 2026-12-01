@@ -1,0 +1,31 @@
+{
+  "actor_objective": "td3_bc",
+  "alpha": 0.1,
+  "comparison_curriculum_problem_file": "${PROJECT_ROOT}/pddl_file/curriculum_training_problem-2.pddl",
+  "cross_trajectory_final_goal_probability": 0.0,
+  "curriculum_problem_file": "${PROJECT_ROOT}/pddl_file/curriculum_training_problem-2-complete.pddl",
+  "curriculum_stage": 2,
+  "dataset": "${PROJECT_ROOT}/json_trajectories/sequence_pick_place_physical_contact_release_v1_curriculum2_complete4000_supp4877117",
+  "dataset_format": "physical_pkl",
+  "evaluation_episodes": 25,
+  "evaluation_horizon": 1200,
+  "event_category_weights": {
+    "attachment": 1.0,
+    "displacement": 1.0,
+    "lift": 1.0,
+    "placement": 1.0,
+    "release": 1.0
+  },
+  "event_displacement_threshold_m": 0.02,
+  "event_focus_probability": 0.5,
+  "event_lift_height_threshold_m": 0.85,
+  "event_sampling_mode": "five_event",
+  "experiment_label": "b1_five_event_original_reward",
+  "future_goal_sampling": "dynamic",
+  "goal_achievement_mode": "object_centric",
+  "object_goal_position_threshold_m": 0.03,
+  "physical_expected_transitions": "219",
+  "source_scrl_job": "4558536",
+  "target_object_index": 0,
+  "wandb_group": "td3_bc_c2_b_matrix"
+}

@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="512.39952pt" height="375.592722pt" viewBox="0 0 512.39952 375.592722" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-10-30T18:01:05.046022</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.9.4, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 375.592722 
+L 512.39952 375.592722 
+L 512.39952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 44.151875 295.950188 
+L 505.19952 295.950188 
+L 505.19952 34.971563 
+L 44.151875 34.971563 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="meed1f361b6" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#meed1f361b6" x="182.318397" y="295.950188" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font: 10.5px 'Linux Libertine O'; text-anchor: middle" x="182.318397" y="310.27886" transform="rotate(-0 182.318397 310.27886)">SCRL + LAMA</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#meed1f361b6" x="367.032998" y="295.950188" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font: 10.5px 'Linux Libertine O'; text-anchor: middle" x="367.032998" y="310.27886" transform="rotate(-0 367.032998 310.27886)">TD3+BC + LAMA</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_3">
+      <path d="M 44.151875 295.950188 
+L 505.19952 295.950188 
+" clip-path="url(#p57cd3b48cd)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <defs>
+       <path id="mb8229568fc" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mb8229568fc" x="44.151875" y="295.950188" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font: 10.5px 'Linux Libertine O'; text-anchor: end" x="37.151875" y="299.614524" transform="rotate(-0 37.151875 299.614524)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_5">
+      <path d="M 44.151875 245.761991 
+L 505.19952 245.761991 
+" clip-path="url(#p57cd3b48cd)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mb8229568fc" x="44.151875" y="245.761991" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font: 10.5px 'Linux Libertine O'; text-anchor: end" x="37.151875" y="249.426327" transform="rotate(-0 37.151875 249.426327)">20</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_7">
+      <path d="M 44.151875 195.573793 
+L 505.19952 195.573793 
+" clip-path="url(#p57cd3b48cd)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mb8229568fc" x="44.151875" y="195.573793" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font: 10.5px 'Linux Libertine O'; text-anchor: end" x="37.151875" y="199.238129" transform="rotate(-0 37.151875 199.238129)">40</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_9">
+      <path d="M 44.151875 145.385596 
+L 505.19952 145.385596 
+" clip-path="url(#p57cd3b48cd)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mb8229568fc" x="44.151875" y="145.385596" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font: 10.5px 'Linux Libertine O'; text-anchor: end" x="37.151875" y="149.049932" transform="rotate(-0 37.151875 149.049932)">60</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_11">
+      <path d="M 44.151875 95.197399 
+L 505.19952 95.197399 
+" clip-path="url(#p57cd3b48cd)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mb8229568fc" x="44.151875" y="95.197399" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font: 10.5px 'Linux Libertine O'; text-anchor: end" x="37.151875" y="98.861735" transform="rotate(-0 37.151875 98.861735)">80</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_13">
+      <path d="M 44.151875 45.009202 
+L 505.19952 45.009202 
+" clip-path="url(#p57cd3b48cd)" style="fill: none; stroke: #d9d9d9; stroke-opacity: 0.8; stroke-width: 0.65; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mb8229568fc" x="44.151875" y="45.009202" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font: 10.5px 'Linux Libertine O'; text-anchor: end" x="37.151875" y="48.673538" transform="rotate(-0 37.151875 48.673538)">100</text>
+     </g>
+    </g>
+    <g id="text_9">
+     <text style="font: 12px 'Linux Libertine O'; text-anchor: middle" x="15.695625" y="165.460875" transform="rotate(-90 15.695625 165.460875)">Episodes (%)</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 44.151875 295.950188 
+L 44.151875 34.971563 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 44.151875 295.950188 
+L 505.19952 295.950188 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 130.598308 295.950188 
+L 234.038485 295.950188 
+L 234.038485 248.2714 
+L 130.598308 248.2714 
+z
+" clip-path="url(#p57cd3b48cd)" style="fill: #c8553d; stroke: #ffffff; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 315.31291 295.950188 
+L 418.753087 295.950188 
+L 418.753087 50.028022 
+L 315.31291 50.028022 
+z
+" clip-path="url(#p57cd3b48cd)" style="fill: #c8553d; stroke: #ffffff; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_10">
+    <text style="fill: #ffffff; font: 700 10.5px 'Linux Libertine O'; text-anchor: middle" x="182.318397" y="274.546302" transform="rotate(-0 182.318397 274.546302)">19%</text>
+   </g>
+   <g id="text_11">
+    <text style="fill: #ffffff; font: 700 10.5px 'Linux Libertine O'; text-anchor: middle" x="367.032998" y="175.424612" transform="rotate(-0 367.032998 175.424612)">98%</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 130.598308 248.2714 
+L 234.038485 248.2714 
+L 234.038485 225.686712 
+L 130.598308 225.686712 
+z
+" clip-path="url(#p57cd3b48cd)" style="fill: #e9a23b; stroke: #ffffff; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 315.31291 50.028022 
+L 418.753087 50.028022 
+L 418.753087 47.518612 
+L 315.31291 47.518612 
+z
+" clip-path="url(#p57cd3b48cd)" style="fill: #e9a23b; stroke: #ffffff; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_12">
+    <text style="fill: #202020; font: 700 10.5px 'Linux Libertine O'; text-anchor: middle" x="182.318397" y="239.414564" transform="rotate(-0 182.318397 239.414564)">9%</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 130.598308 225.686712 
+L 234.038485 225.686712 
+L 234.038485 45.009202 
+L 130.598308 45.009202 
+z
+" clip-path="url(#p57cd3b48cd)" style="fill: #4c78a8; stroke: #ffffff; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 315.31291 47.518612 
+L 418.753087 47.518612 
+L 418.753087 47.518612 
+L 315.31291 47.518612 
+z
+" clip-path="url(#p57cd3b48cd)" style="fill: #4c78a8; stroke: #ffffff; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_13">
+    <text style="fill: #ffffff; font: 700 10.5px 'Linux Libertine O'; text-anchor: middle" x="182.318397" y="137.783465" transform="rotate(-0 182.318397 137.783465)">72%</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 130.598308 45.009202 
+L 234.038485 45.009202 
+L 234.038485 45.009202 
+L 130.598308 45.009202 
+z
+" clip-path="url(#p57cd3b48cd)" style="fill: #59a14f; stroke: #ffffff; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 315.31291 47.518612 
+L 418.753087 47.518612 
+L 418.753087 45.009202 
+L 315.31291 45.009202 
+z
+" clip-path="url(#p57cd3b48cd)" style="fill: #59a14f; stroke: #ffffff; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 449.855115 51.974604 
+Q 435.261371 50.426521 420.667627 48.878437 
+" style="fill: none; stroke: #555555; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_14">
+    <text style="fill: #303030; font: 700 10.5px 'Linux Libertine O'; text-anchor: start" x="453.848861" y="55.474821" transform="rotate(-0 453.848861 55.474821)">1%</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 449.870823 41.553681 
+Q 435.269483 43.831459 420.668143 46.109238 
+" style="fill: none; stroke: #555555; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_15">
+    <text style="fill: #303030; font: 700 10.5px 'Linux Libertine O'; text-anchor: start" x="453.848861" y="42.42589" transform="rotate(-0 453.848861 42.42589)">1%</text>
+   </g>
+   <g id="text_16">
+    <text style="fill: #505050; font: 10px 'Linux Libertine O'; text-anchor: middle" x="274.675698" y="28.677196" transform="rotate(-0 274.675698 28.677196)">Action active or most recently attempted at termination, after replanning</text>
+   </g>
+   <g id="text_17">
+    <text style="font: 14px 'Linux Libertine O'; text-anchor: middle" x="274.675698" y="16.971563" transform="rotate(-0 274.675698 16.971563)">Terminal Primitive Distribution in Planner-Based Deployment</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_15">
+     <path d="M 152.527885 346.677409 
+L 173.527885 346.677409 
+L 173.527885 339.327409 
+L 152.527885 339.327409 
+z
+" style="fill: #c8553d; stroke: #ffffff; stroke-width: 0.9; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font: 10.5px 'Linux Libertine O'; text-anchor: start" x="181.927885" y="346.677409" transform="rotate(-0 181.927885 346.677409)">Object 0 pick</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 152.527885 361.735065 
+L 173.527885 361.735065 
+L 173.527885 354.385065 
+L 152.527885 354.385065 
+z
+" style="fill: #e9a23b; stroke: #ffffff; stroke-width: 0.9; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font: 10.5px 'Linux Libertine O'; text-anchor: start" x="181.927885" y="361.735065" transform="rotate(-0 181.927885 361.735065)">Object 0 placement</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 285.175698 346.677409 
+L 306.175698 346.677409 
+L 306.175698 339.327409 
+L 285.175698 339.327409 
+z
+" style="fill: #4c78a8; stroke: #ffffff; stroke-width: 0.9; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font: 10.5px 'Linux Libertine O'; text-anchor: start" x="314.575697" y="346.677409" transform="rotate(-0 314.575697 346.677409)">Object 1 pick</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 285.175698 361.735065 
+L 306.175698 361.735065 
+L 306.175698 354.385065 
+L 285.175698 354.385065 
+z
+" style="fill: #59a14f; stroke: #ffffff; stroke-width: 0.9; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_21">
+     <text style="font: 10.5px 'Linux Libertine O'; text-anchor: start" x="314.575697" y="361.735065" transform="rotate(-0 314.575697 361.735065)">Object 1 placement</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p57cd3b48cd">
+   <rect x="44.151875" y="34.971563" width="461.047645" height="260.978625"/>
+  </clipPath>
+ </defs>
+</svg>

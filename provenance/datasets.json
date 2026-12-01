@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "artifacts": [
+    {
+      "id": "scrl_c1_rgb_4000_hold110",
+      "relative_storage_hint": "data/sequence_pick_place/sequence_pick_place_curriculum1_lama_4000trajs_gripper_minus1_hold110.pkl",
+      "bytes": 24681548629,
+      "trajectories": 4000,
+      "purpose": "SCRL Curriculum 1 training",
+      "included": false,
+      "checksum": null,
+      "checksum_note": "Not computed for the 23+ GB external artifact during minimal release preparation."
+    },
+    {
+      "id": "scrl_c2_rgb_4000_hold110",
+      "relative_storage_hint": "data/sequence_pick_place/sequence_pick_place_curriculum2_lama_4000trajs_gripper_minus1_hold110.pkl",
+      "bytes": 33576583348,
+      "trajectories": 4000,
+      "purpose": "SCRL Curriculum 2 training",
+      "included": false,
+      "checksum": null
+    },
+    {
+      "id": "scrl_c3_rgb_4000_hold110",
+      "relative_storage_hint": "data/sequence_pick_place/sequence_pick_place_curriculum3_lama_4000trajs_gripper_minus1_hold110.pkl",
+      "bytes": 48809168457,
+      "trajectories": 4000,
+      "purpose": "SCRL Curriculum 3 training",
+      "included": false,
+      "checksum": null
+    },
+    {
+      "id": "scrl_c4_rgb_4000",
+      "relative_storage_hint": "data/sequence_pick_place/sequence_pick_place_curriculum4_lama_steps110_from4631871_epoch200_peak_4000trajs_gripper_minus1.pkl",
+      "bytes": 77276005449,
+      "trajectories": 4000,
+      "purpose": "SCRL Curriculum 4 training",
+      "included": false,
+      "checksum": null
+    },
+    {
+      "id": "td3bc_c1_physical_corrected_4000",
+      "relative_storage_hint": "json_trajectories/sequence_pick_place_physical_contact_v1_complete4000_supp4878840",
+      "bytes": 369859320,
+      "trajectories": 4000,
+      "transitions_per_trajectory": 109,
+      "purpose": "Corrected physical C1 demonstrations for TD3+BC",
+      "included": false,
+      "checksum": null
+    },
+    {
+      "id": "td3bc_c2_physical_corrected_4000",
+      "relative_storage_hint": "json_trajectories/sequence_pick_place_physical_contact_release_v1_curriculum2_complete4000_supp4877117",
+      "bytes": 745562677,
+      "trajectories": 4000,
+      "transitions_per_trajectory": 219,
+      "purpose": "Corrected physical C2 demonstrations for TD3+BC",
+      "included": false,
+      "checksum": null
+    },
+    {
+      "id": "td3bc_c3_physical_corrected_4000",
+      "relative_storage_hint": "json_trajectories/sequence_pick_place_physical_contact_release_v1_curriculum3_complete4000_supp4942702",
+      "bytes": 1468936698,
+      "trajectories": 4000,
+      "purpose": "Assembled physical C3 demonstrations; validate acceptance manifest before reuse",
+      "included": false,
+      "checksum": null,
+      "status": "available_but_not_used_by_final_selected_td3bc_c2_policy"
+    },
+    {
+      "id": "td3bc_c4_physical",
+      "purpose": "Physical C4 demonstrations",
+      "included": false,
+      "status": "no_single_complete_validated_4000_trajectory_dataset_identified"
+    }
+  ]
+}

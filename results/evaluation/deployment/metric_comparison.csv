@@ -1,0 +1,6 @@
+controller,metric_scope,intended_pick_object0_success,intended_place_object0_success,intended_pick_object1_success,intended_place_object1_success,physical_object0_grasp,physical_object0_placement,physical_object1_grasp,physical_object1_placement,full_task_success
+SCRL + LAMA,target-relative original,81,78,0,0,81,78,0,0,0
+SCRL + LAMA,identity-based log-confirmed lower bound,81,78,0,0,81,78,0,0,0
+TD3+BC + LAMA,target-relative original,1,0,0,0,2,0,0,0,0
+TD3+BC + LAMA,identity-based log-confirmed lower bound,1,0,0,0,2,0,1,0,0
+Flat SCRL,identity-based continuous exact,not_applicable,not_applicable,not_applicable,not_applicable,60,1,6,0,0

@@ -1,0 +1,6 @@
+experiment,run_id,peak_endpoint_success,peak_epoch,final_endpoint_success,epochs_completed,configured_epochs,evaluation_horizon,training_seed,pretrained_checkpoint
+c1_4493149,4493149,0.32,235,0.24,300,300,300,unrecorded,no
+c2_4558536,4558536,0.64,95,0.4,300,300,1200,unrecorded,yes
+c3_4631871,4631871,0.08,200,0.0,300,300,1200,unrecorded,yes
+c4_4741516,4741516,0.04,35,0.0,300,300,880,unrecorded,yes
+c2_scratch_4969043,4969043,0.92,65,0.52,290,300,1200,unrecorded,no

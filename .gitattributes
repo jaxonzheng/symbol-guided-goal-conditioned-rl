@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+
+# Preserve whitespace in imported research code and structured result artifacts.
+# Normalizing it would obscure provenance without changing executable behavior.
+*.py whitespace=-trailing-space,-space-before-tab
+*.pddl whitespace=-trailing-space,-space-before-tab
+*.sh whitespace=-trailing-space,-space-before-tab
+*.csv whitespace=-trailing-space,-space-before-tab
+*.xml whitespace=-trailing-space,-space-before-tab
+*.txt whitespace=-trailing-space,-space-before-tab
+*.svg whitespace=-trailing-space,-space-before-tab

@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments and editors
+.env
+.env.*
+.venv/
+.vscode/
+.idea/
+
+# Credentials and local configuration
+.netrc
+.aws/
+.wandb/
+wandb/
+
+# Large/generated research artifacts
+data/
+json_samples/
+json_trajectories/
+checkpoints/
+models/
+slurm_logs/
+slurm_train_logs/
+sbatch/slurm_train_logs/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.npz
+*.mp4
+*.gif
+*.log
+
+# Robot assets are distributed separately
+stretch_env/assets/
+
+# Local outputs
+outputs/
+runs/
+td3_bc_runs/
+# Additional generated outputs
+*.out
+*.err
+*.swp
+*.swo
+/core
+/core.*
+videos/
+tensorboard/
+build/
+dist/
+*.egg-info/

@@ -1,0 +1,8 @@
+{
+  "episodes": 100,
+  "metric": "endpoint_curriculum_goal_success",
+  "model_prefix": "${PROJECT_ROOT}/sbatch/evaluation_logs/td3_bc_c2_scratch_4971715_best_100/4978774/model/best",
+  "normalization_path": "${PROJECT_ROOT}/sbatch/evaluation_logs/td3_bc_c2_scratch_4971715_best_100/4978774/model/state_normalization.npz",
+  "score": 0.13,
+  "step": 0
+}

@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "artifacts": [
+    {
+      "id": "scrl_c1_4493149_best",
+      "filename": "best.pt",
+      "bytes": 244789342,
+      "sha256": "3fc699b628668c534b7ddd621899637c4c84614fa926fe756ee8bf1c50ae5660",
+      "purpose": "SCRL C1 selected checkpoint and C2 warm start",
+      "included": false,
+      "available_at_audit": true
+    },
+    {
+      "id": "scrl_c2_4558536_best",
+      "filename": "best.pt",
+      "bytes": 244902046,
+      "sha256": "cde91cbc5911f1623df803f333f0fdbd3d9b368baf78b2a91d37b5392f796c81",
+      "purpose": "Selected SCRL C2 policy used in planner and Flat SCRL deployment",
+      "included": false,
+      "available_at_audit": true
+    },
+    {
+      "id": "scrl_c3_4631871_peak",
+      "purpose": "Historical SCRL C3 selected checkpoint",
+      "included": false,
+      "available_at_audit": false,
+      "note": "No best.pt or iteration checkpoint remained in the audited run directory."
+    },
+    {
+      "id": "scrl_c4_4741516_peak",
+      "purpose": "Historical SCRL C4 selected checkpoint",
+      "included": false,
+      "available_at_audit": false,
+      "note": "No best.pt or iteration checkpoint remained in the audited run directory."
+    },
+    {
+      "id": "td3bc_c1_4899189_best_actor",
+      "filename": "best_actor",
+      "bytes": 326246,
+      "sha256": "19ac826598073e470ac577d15f59ecfcb7e2580966e2ab28c46f86bb489b66fc",
+      "included": false,
+      "available_at_audit": true
+    },
+    {
+      "id": "td3bc_c1_4899189_normalization",
+      "filename": "state_normalization.npz",
+      "bytes": 716,
+      "sha256": "dbbb1924ad47ece673b24b65b2da75c8980c071444ef8cc52af86d23cef05534",
+      "included": false,
+      "available_at_audit": true
+    },
+    {
+      "id": "td3bc_c2_4926714_best_actor",
+      "filename": "best_actor",
+      "bytes": 326246,
+      "sha256": "dafefac637a87168139d63880d71cdaf6e57dff3f03795cc78980ac97578eb8e",
+      "purpose": "Selected TD3+BC C2 actor used in planner deployment",
+      "included": false,
+      "available_at_audit": true
+    },
+    {
+      "id": "td3bc_c2_4926714_best_critic",
+      "filename": "best_critic",
+      "bytes": 653618,
+      "sha256": "c6690eac3ac0187264d0adb7b6793ea813a5e4b9107b217f957b714afb206c70",
+      "included": false,
+      "available_at_audit": true
+    },
+    {
+      "id": "td3bc_c2_4926714_normalization",
+      "filename": "state_normalization.npz",
+      "bytes": 716,
+      "sha256": "dbbb1924ad47ece673b24b65b2da75c8980c071444ef8cc52af86d23cef05534",
+      "included": false,
+      "available_at_audit": true
+    }
+  ]
+}

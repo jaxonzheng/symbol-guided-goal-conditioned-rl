@@ -1,0 +1,2 @@
+epoch,eval/state_desired_goal/final/curriculum_goal_success Mean,time/epoch_time (s),time/evaluation sampling (s)
+0,0.66,27067.23992872238,26189.818246126175

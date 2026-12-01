@@ -1,0 +1,14 @@
+{
+  "assembled_at": "2026-11-20",
+  "repository_title": "Symbol-Guided Goal-Conditioned Reinforcement Learning for Domestic Service Robots",
+  "source_revision": "c956c2d9e6686bc9b69c8b2646cebe4ebe6b61be",
+  "source_working_tree_dirty": true,
+  "scrl_upstream_repository": "https://github.com/chongyi-zheng/stable_contrastive_rl.git",
+  "scrl_upstream_base_commit": "83374b0203901d312ec74b4c9511da674958d485",
+  "first_thesis_commit": "8d980c455ec9dfceb33fb36ae8f6366aa9c4896c",
+  "td3_bc_upstream_repository": "https://github.com/sfujim/TD3_BC.git",
+  "td3_bc_upstream_commit": "8791ad7d7656cb8396f1b3ac8c37f170b2a2dd5f",
+  "history_copied": false,
+  "assembly_policy": "Selected source and compact result files were copied into a new tree; generated data, logs, checkpoints, private configuration, unresolved robot assets, and the original .git directory were excluded.",
+  "note": "Because the source workspace contained thesis modifications not represented by the recorded commit, the release manifest and file checksums define the assembled snapshot."
+}

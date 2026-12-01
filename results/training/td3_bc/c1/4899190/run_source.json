@@ -1,0 +1,19 @@
+{
+  "actor_objective": "td3_bc",
+  "alpha": 0.5,
+  "curriculum_stage": 1,
+  "dataset": "${PROJECT_ROOT}/json_trajectories/sequence_pick_place_physical_contact_v1_complete4000_supp4878840",
+  "dataset_format": "physical_pkl",
+  "evaluation_episodes": 25,
+  "evaluation_horizon": 300,
+  "event_displacement_threshold_m": 0.02,
+  "event_focus_probability": 0.5,
+  "experiment_label": "physical4000_c1_object_centric_0p03m_eventfocus0p5_alpha0p5_25k",
+  "future_goal_sampling": "dynamic",
+  "goal_achievement_mode": "object_centric",
+  "object_goal_position_threshold_m": 0.03,
+  "physical_expected_transitions": "109",
+  "source_scrl_job": "4493149",
+  "target_object_index": 0,
+  "wandb_group": "td3_bc_c1_object_centric_event_focus"
+}

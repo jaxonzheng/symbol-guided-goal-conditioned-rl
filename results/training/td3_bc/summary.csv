@@ -1,0 +1,13 @@
+curriculum,run_id,objective,alpha,goal_mode,position_threshold_m,cross_trajectory_probability,event_focus_probability,best_success_rate,best_step,final_success_rate,training_seed
+c1,4880198,pure_bc,0.0,,,,,0.52,25000,0.52,0
+c1,4899189,td3_bc,0.1,object_centric,0.03,,0.5,0.24,5000,0.0,0
+c1,4899190,td3_bc,0.5,object_centric,0.03,,0.5,0.0,0,0.0,0
+c1,4899191,td3_bc,1.0,object_centric,0.03,,0.5,0.0,0,0.0,0
+c1,4899192,td3_bc,2.5,object_centric,0.03,,0.5,0.0,0,0.0,0
+c1,4899193,td3_bc,0.1,object_centric,0.05,,0.5,0.08,5000,0.0,0
+c1,4899194,td3_bc,0.5,object_centric,0.05,,0.5,0.0,0,0.0,0
+c1,4899195,td3_bc,1.0,object_centric,0.05,,0.5,0.0,0,0.0,0
+c1,4899196,td3_bc,2.5,object_centric,0.05,,0.5,0.0,0,0.0,0
+c2,4926712,td3_bc,0.1,object_centric,0.03,0.0,0.5,0.08,20000,0.0,0
+c2,4926713,td3_bc,0.1,object_centric,0.03,0.5,0.5,0.16,10000,0.12,0
+c2,4926714,td3_bc,0.1,hybrid_c2,0.03,0.5,0.5,0.16,20000,0.04,0
