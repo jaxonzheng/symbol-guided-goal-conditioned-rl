@@ -20,7 +20,7 @@ This directory records the origin of source and compact experimental artifacts i
 The thesis initially explored Grace Liu, Michael Tang, and Benjamin Eysenbach's
 **Single-Goal Contrastive Reinforcement Learning (SGCRL)** framework. The
 Stretch MuJoCo environment was added during work in the local SGCRL fork and
-was not present in its upstream parent. During the later transition to Stable
+was not present in its upstream parent. During the later transition to Stabilizing
 Contrastive Reinforcement Learning, the reusable environment files were
 intentionally copied into the thesis workspace and subsequently extended. The
 release contains that final SCRL-based implementation only; it does not contain
@@ -44,6 +44,10 @@ release content, including staged and untracked research-snapshot files.
 ## Experimental artifacts
 
 - `results_manifest.csv` maps every published compact result to its checksum and source category. Its hashes apply to `results/` only and are independent of the whole-release manifest.
+- `../docs/figures/` contains five original thesis SVGs copied byte-for-byte
+  from the research workspace for README presentation. Their authorship,
+  original relative paths, and verification status are recorded in
+  `CODE_ATTRIBUTION.csv`.
 - `datasets.json` describes the external demonstration datasets required for training.
 - `checkpoints.json` describes the external selected checkpoints and normalization files required for evaluation or deployment.
 

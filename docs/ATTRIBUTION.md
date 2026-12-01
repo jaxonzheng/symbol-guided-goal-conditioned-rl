@@ -67,12 +67,23 @@ authored `state_observation_wrapper.py`. He also confirms authority to publish
 the thesis-specific work. Identified third-party components retain their own
 attribution and license terms.
 
+## Thesis figures
+
+The five SVG files under `docs/figures/` are original thesis figures supplied
+by Jaxon Cheng and copied unchanged from the research workspace for README
+presentation. They depict the MuJoCo environment, online symbolic deployment,
+offline demonstration generation and training, stage-wise deployment success,
+and replanning and recovery outcomes. Jaxon Cheng has confirmed authorship and
+public-release rights for these figures. Their file-level checksums and source
+paths are recorded in `provenance/CODE_ATTRIBUTION.csv` and the whole-release
+manifests.
+
 ## File-level record
 
 [`../provenance/CODE_ATTRIBUTION.csv`](../provenance/CODE_ATTRIBUTION.csv)
 provides the authoritative release-file classification. It records exact
 upstream commits and paths, byte-identity evidence, modification summaries,
-and unresolved verification status. Several files inherited through SCRL
+and verification status. Several files inherited through SCRL
 contain their own RAD, MAML-RL, ProMP, or visualization provenance
 comments. Those relationships are retained and marked for source-specific
 license/notice verification rather than being represented as thesis-authored.
